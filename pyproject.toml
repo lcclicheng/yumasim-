@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yumasim"
+version = "0.1.0"
+description = "Offline incentive-mechanism simulator for Bittensor subnets: stress-test Yuma Consensus against Sybil miners, weight copying and validator cartels before you launch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ernest Li" }]
+keywords = ["bittensor", "yuma-consensus", "incentive-mechanism", "simulation", "subnet"]
+
+[project.scripts]
+yumasim = "yumasim.cli:main"
+
+[tool.setuptools]
+packages = ["yumasim"]
